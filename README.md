@@ -1,0 +1,19 @@
+# C&R Tree Solutions LLC website
+
+Static site for crtreesolutions.com. Plain HTML, no build step: edit a file, commit, push, and GitHub Pages publishes it in about a minute.
+
+- `index.html`: the whole home page (services, team, FAQ, estimate form).
+- `privacy.html`: privacy policy, linked from the form and the footer.
+- `logo.png`: the C&R Tree Solutions logo (cut from a phone screenshot; swap in the original file when we have it, same name).
+- `favicon.png`, `apple-touch-icon.png`, `icon-tree.png`: the tree from the logo.
+- `share-image.png`: the picture shown when the link is shared.
+
+## Estimate form
+
+No prices or size questions on purpose: every tree job is quoted on site.
+The form sends through Formspree. In `index.html`, search for `FORM_ENDPOINT` and paste the form's link (`https://formspree.io/f/...`).
+While it's empty, the form doesn't pretend to send: it offers the visitor a pre-filled email to the address in `ALERT_EMAILS` and a call button.
+
+## Phone numbers
+
+Carl's 304-377-8341 is the 24/7 emergency line everywhere (header, emergency band, mobile Call button). Search for `3043778341` to change it.
