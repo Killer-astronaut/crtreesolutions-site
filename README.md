@@ -17,3 +17,7 @@ While it's empty, the form doesn't pretend to send: it offers the visitor a pre-
 ## Phone numbers
 
 Carl's 304-377-8341 is the 24/7 emergency line everywhere (header, emergency band, mobile Call button). Search for `3043778341` to change it.
+
+## Christmas theme
+
+Lights over the headline, frost in the top section's corners and light snowfall. To turn it off after the holidays, change `<body class="holiday">` to `<body>` in `index.html` and push.
