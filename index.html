@@ -658,11 +658,11 @@
 <script>
 (function(){
   // ================= ESTIMATE REQUEST SETUP =================
-  // Paste the Formspree form link here once C&R Tree Solutions' form is made
-  // (formspree.io > New form). Until then, the form offers the visitor a
-  // pre-filled email instead, so no request is ever lost or falsely "received".
-  var FORM_ENDPOINT = "";
-  // Where the "Email my request" fallback goes.
+  // Requests go to the same Formspree form as the C&R Land Solutions site
+  // (account: c.r.excavation11@gmail.com, sign in at formspree.io), so they land
+  // in C&R's Gmail. Tree requests have "New tree estimate request" in the subject.
+  var FORM_ENDPOINT = "https://formspree.io/f/xgayedyr";
+  // Only used for the "Email my request" button if Formspree can't be reached.
   var ALERT_EMAILS = ["c.r.excavation11@gmail.com"];
   // ==========================================================
 

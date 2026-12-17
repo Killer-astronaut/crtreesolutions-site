@@ -11,8 +11,8 @@ Static site for crtreesolutions.com. Plain HTML, no build step: edit a file, com
 ## Estimate form
 
 No prices or size questions on purpose: every tree job is quoted on site.
-The form sends through Formspree. In `index.html`, search for `FORM_ENDPOINT` and paste the form's link (`https://formspree.io/f/...`).
-While it's empty, the form doesn't pretend to send: it offers the visitor a pre-filled email to the address in `ALERT_EMAILS` and a call button.
+The form sends through C&R's existing Formspree form (`https://formspree.io/f/xgayedyr`, the same one the C&R Land Solutions site uses), so requests arrive in the company Gmail with "New tree estimate request" in the subject. Both sites share the free plan's 50 submissions a month.
+If Formspree can't be reached, the form says so and offers a pre-filled email to the address in `ALERT_EMAILS` and a call button.
 
 ## Phone numbers
 
